@@ -1,6 +1,6 @@
 # Delete chats for DeepSeek Harness v0.1.0
 
-First public release candidate of a small, dependency-free DSH bundle for permanently deleting an idle chat from its sidebar menu.
+First public release of a small, dependency-free DSH bundle for permanently deleting an idle chat from its sidebar menu.
 
 ## Highlights
 
@@ -38,6 +38,6 @@ Read the [README](https://github.com/Andrew-Saliba/Deepseek-Harness-Delete-Chats
 
 ## Verification
 
-The release checklist requires Node.js 24 tests on Linux and Windows, package hygiene checks, and inspection of the actual npm pack file list. Maintainers must not create the GitHub release unless those steps and a disposable-chat acceptance check pass on the tagged commit.
+The 31 automated tests passed locally on Windows and in GitHub Actions on Linux (Ubuntu) and Windows with Node.js 24. Package hygiene checks passed and the packed archive was inspected, extracted, and probed in isolation. Live deletion acceptance was exercised on Windows with a synthetic chat only; other operating systems and DSH versions remain untested.
 
 **License:** MIT. Not affiliated with or endorsed by DeepSeek.
