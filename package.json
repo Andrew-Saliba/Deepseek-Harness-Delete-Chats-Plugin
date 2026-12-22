@@ -1,0 +1,62 @@
+{
+  "name": "dsh-delete-chats",
+  "version": "0.1.0",
+  "description": "Confirmation-gated permanent deletion of idle chats for DeepSeek Harness.",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "chat",
+    "delete",
+    "privacy"
+  ],
+  "author": "dsh-delete-chats contributors",
+  "homepage": "https://github.com/Andrew-Saliba/Deepseek-Harness-Delete-Chats-Plugin#readme",
+  "bugs": {
+    "url": "https://github.com/Andrew-Saliba/Deepseek-Harness-Delete-Chats-Plugin/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Andrew-Saliba/Deepseek-Harness-Delete-Chats-Plugin.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "scripts": {
+    "test": "node test/run-tests.mjs",
+    "check": "node scripts/check-release.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  },
+  "license": "MIT"
+}

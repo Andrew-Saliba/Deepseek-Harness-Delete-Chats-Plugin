@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Delete chats",
+    "description": "Adds a red Delete chat… action to each chat's ••• menu. Confirming permanently removes that idle chat from this DeepSeek Harness profile: it closes the open chat agent, removes its JSONL log directory, deletes its projection-cache record, reconciles the SQLite search index when content search is enabled, and clears workspace, pin, and archive references. Chats that are running, have queued messages, or have active background work or schedules are refused. Only app-managed chat data is erased; forks and other chats, workspace files, exported logs, and app attachment copies remain. Deletion cannot be undone. Disable the bundle to remove the menu item and API routes; already deleted chats stay deleted."
+  }
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="delete-chats-enamel" x1="18" y1="6" x2="18" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+  <path d="M14 10.3V8.7C14 7.65 14.9 6.8 16 6.8H20C21.1 6.8 22 7.65 22 8.7V10.3" stroke="url(#delete-chats-enamel)" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="6.8" y="9.6" width="22.4" height="4.3" rx="2.15" fill="url(#delete-chats-enamel)"/>
+  <path d="M9.6 15.2C9.6 14.65 10.07 14.2 10.65 14.2H25.35C25.93 14.2 26.4 14.65 26.4 15.2L24.95 27.15C24.72 29.05 23.12 30.5 21.22 30.5H14.78C12.88 30.5 11.28 29.05 11.05 27.15L9.6 15.2Z" fill="url(#delete-chats-enamel)"/>
+  <path d="M15 18.1V26M21 18.1V26" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="1.9" stroke-linecap="round"/>
+</svg>

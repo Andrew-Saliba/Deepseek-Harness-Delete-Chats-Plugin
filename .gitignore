@@ -1,0 +1,15 @@
+# Dependencies are never required for this package.
+node_modules/
+
+# Maintainer-produced package archives and checksums are uploaded to GitHub Releases.
+release-artifacts/
+*.tgz
+
+# Local packaging/install probes in a workspace checkout.
+.npm-cache/
+.consumer-test/
+
+# Local diagnostics.
+*.log
+.DS_Store
+Thumbs.db
